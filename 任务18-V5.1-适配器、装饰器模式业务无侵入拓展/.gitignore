@@ -1,0 +1,3 @@
+# Python测试辅助模块的本机缓存
+__pycache__/
+*.pyc
